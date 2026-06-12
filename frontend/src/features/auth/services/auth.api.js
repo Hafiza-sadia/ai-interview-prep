@@ -3,7 +3,7 @@ import axios from "axios"; //
 // Axios Instance banana (Line 4-7)
 // Isse base URL aur cookies configuration globally set ho jati hain
 const api = axios.create({
-    baseURL: 'http://localhost:3000/api',
+    baseURL: import.meta.env.VITE_API_URL || 'http://localhost:3000/api',
     withCredentials: true
 });
 
