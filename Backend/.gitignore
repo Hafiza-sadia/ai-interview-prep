@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+
+# Logs and debug files
+npm-debug.log
+yarn-error.log
+ai-debug-error.log
+debug.log
+type_check.txt
+instance_check.txt
+result_check.txt
+ai_check.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
